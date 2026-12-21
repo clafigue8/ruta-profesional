@@ -12,13 +12,14 @@ Responde siempre en **español**. Explica todo como para alguien que está apren
 ## Objetivos
 1. Ganar buen dinero (ML Engineer / Applied Scientist, idealmente remoto).
 2. Llegar a ser **investigadora**.
-3. Ramas: **Machine Learning**, **IA**, **Telecomunicaciones** (+ posible cruce con energía/redes eléctricas).
+3. Ramas: **Machine Learning**, **IA**, **Telecomunicaciones** y **generación fotovoltaica**.
 4. Estudiar una maestría con beca completa (Honduras o extranjero).
 
 ## Decisiones tomadas
-- Nicho diferenciador: **IA aplicada a telecomunicaciones** (5G/6G, redes inalámbricas). Alternativa: **IA para sistemas eléctricos** (smart grids), que aprovecha su carrera.
+- Nicho diferenciador: **IA aplicada a telecomunicaciones** (5G/6G, redes inalámbricas). Alternativa fuerte: **IA para generación fotovoltaica** (pronóstico solar, detección de fallas), que aprovecha su carrera.
 - Base de datos de cursos: `cursos.csv` (abre en Excel o Google Sheets).
 - Avance de cada sesión: `bitacora.md`.
+- Libros gratuitos por rama y nivel: `biblioteca.md`.
 
 ## Cómo trabajar con ella
 - Al terminar cada sesión, actualiza `bitacora.md` y el campo `estado` de `cursos.csv`.

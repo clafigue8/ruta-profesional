@@ -1,4 +1,4 @@
-# 🚀 Mi ruta profesional: ML · IA · Telecomunicaciones
+# 🚀 Mi ruta profesional: ML · IA · Telecomunicaciones · Fotovoltaica
 
 Repositorio para organizar los cursos, el avance y las metas de mi carrera.
 Todo lo de aquí es gratis o se puede obtener gratis con ayuda económica.
@@ -12,6 +12,8 @@ Todo lo de aquí es gratis o se puede obtener gratis con ayuda económica.
 | [`03-telecom/`](03-telecom/) | Telecomunicaciones y su cruce con IA |
 | [`04-comunicacion-ingles/`](04-comunicacion-ingles/) | Inglés y hablar en público |
 | [`05-masters-becas/`](05-masters-becas/) | Maestrías y becas completas |
+| [`06-fotovoltaica/`](06-fotovoltaica/) | Generación fotovoltaica y su cruce con IA |
+| [`biblioteca.md`](biblioteca.md) | **Libros y enlaces gratuitos** por rama y nivel |
 | [`cursos.csv`](cursos.csv) | **Base de datos** con todos los cursos y su estado |
 | [`bitacora.md`](bitacora.md) | Qué hice en cada sesión |
 | [`scripts/progreso.py`](scripts/progreso.py) | Programa que muestra mi avance |

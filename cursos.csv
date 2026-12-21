@@ -31,3 +31,7 @@ id,rama,fase,nombre,plataforma,idioma,costo,certificado,url,estado
 30,comunicacion,0,Conversación con nativos (intercambio de idiomas),Apps Tandem / HelloTalk,inglés,gratis,no,https://www.tandem.net/,pendiente
 31,comunicacion,1,Introduction to Public Speaking,Coursera (University of Washington),inglés,gratis con ayuda económica,gratis con ayuda económica,https://www.coursera.org/learn/public-speaking,pendiente
 32,comunicacion,3,Writing in the Sciences,Coursera (Stanford),inglés,gratis con ayuda económica,gratis con ayuda económica,https://www.coursera.org/learn/sciwrite,pendiente
+33,fotovoltaica,1,PVEducation (libro y curso en línea),PVEducation.org,inglés,gratis,no,https://www.pveducation.org/,pendiente
+34,fotovoltaica,1,Solar Energy Basics,Coursera (SUNY),inglés,gratis con ayuda económica,gratis con ayuda económica,https://www.coursera.org/learn/solar-energy-basics,pendiente
+35,fotovoltaica,2,Cursos de Solar Energy de DelftX (modo audit),edX (TU Delft),inglés,gratis (audit),de pago,https://www.edx.org/school/delftx,pendiente
+36,fotovoltaica,2,pvlib-python: simulación de sistemas fotovoltaicos,pvlib (documentación y tutoriales),inglés,gratis,no,https://pvlib-python.readthedocs.io/,pendiente
