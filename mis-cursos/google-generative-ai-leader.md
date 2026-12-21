@@ -1,15 +1,24 @@
-# Gen AI: Unlock Foundational Concepts (nombre por confirmar)
+# Generative AI Leader Certification (ruta de aprendizaje)
+
+Ruta de Google Cloud con **5 actividades** (cursos). Prepara para la certificación *Generative AI Leader*: entender qué puede hacer la IA generativa y cómo aprovecharla en una organización.
+
+> **Ojo:** los cursos de la ruta son gratis, pero el **examen oficial de certificación es de pago**. La insignia de cada curso sí es gratis.
 
 | Campo | Dato |
 |---|---|
 | Plataforma | Google Skills (skills.google), programa Talent Up |
+| Administrada por | Google Cloud |
 | Rama | IA |
 | Estado | en curso |
 | Inicio | 2026-12 |
 | Fin | — |
 | Certificado | Se desbloquea en "Completion" al terminar el curso |
 
-## Temario y avance
+## Actividades de la ruta
+- [ ] Actividad en curso: Gen AI: Unlock Foundational Concepts (nombre por confirmar), temario abajo
+- [ ] Las otras 4 actividades: por registrar
+
+## Temario de la actividad en curso
 
 ### 1. Core gen AI concepts
 - [x] Introduction to gen AI foundational concepts
