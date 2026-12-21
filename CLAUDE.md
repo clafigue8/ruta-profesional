@@ -1,0 +1,26 @@
+# Memoria del proyecto (Claude lee este archivo al empezar cada sesión)
+
+Responde siempre en **español**. Explica todo como para alguien que está aprendiendo a programar desde cero.
+
+## Perfil
+- Estudiante de **Ingeniería Eléctrica** (Honduras), en la etapa final (práctica profesional y graduación).
+- **Inglés:** B1. Lee y entiende, pero casi no ha practicado conversación.
+- **Programación:** no sabe programar todavía y quiere aprender en serio.
+- **Recursos:** priorizar opciones gratuitas o con ayuda económica (Coursera Financial Aid, becas).
+- **Comunicación:** se le da mal hablar en público (no es por pena, le falta práctica).
+
+## Objetivos
+1. Ganar buen dinero (ML Engineer / Applied Scientist, idealmente remoto).
+2. Llegar a ser **investigadora**.
+3. Ramas: **Machine Learning**, **IA**, **Telecomunicaciones** (+ posible cruce con energía/redes eléctricas).
+4. Estudiar una maestría con beca completa (Honduras o extranjero).
+
+## Decisiones tomadas
+- Nicho diferenciador: **IA aplicada a telecomunicaciones** (5G/6G, redes inalámbricas). Alternativa: **IA para sistemas eléctricos** (smart grids), que aprovecha su carrera.
+- Base de datos de cursos: `cursos.csv` (abre en Excel o Google Sheets).
+- Avance de cada sesión: `bitacora.md`.
+
+## Cómo trabajar con ella
+- Al terminar cada sesión, actualiza `bitacora.md` y el campo `estado` de `cursos.csv`.
+- No recomiendes nada de pago sin decirlo claramente y ofrecer una alternativa gratuita.
+- El repositorio es público: no escribas aquí datos personales sensibles (notas, dinero, etc.).

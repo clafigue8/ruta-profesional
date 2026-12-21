@@ -1,0 +1,33 @@
+id,rama,fase,nombre,plataforma,idioma,costo,certificado,url,estado
+1,fundamentos,0,CS50's Introduction to Programming with Python (CS50P),Harvard (edX / sitio CS50),inglés,gratis,gratis desde el sitio de CS50,https://cs50.harvard.edu/python/,pendiente
+2,fundamentos,0,Python for Everybody,py4e.com / Coursera,inglés (subtítulos español),gratis,gratis con ayuda económica de Coursera,https://www.py4e.com/,pendiente
+3,fundamentos,0,Álgebra lineal / Probabilidad y estadística,Khan Academy,español,gratis,no,https://es.khanacademy.org/,pendiente
+4,fundamentos,0,Essence of Linear Algebra (videos),3Blue1Brown (YouTube),inglés (subtítulos español),gratis,no,https://www.3blue1brown.com/,pendiente
+5,fundamentos,0,Git y GitHub básico,GitHub Skills,inglés,gratis,no,https://skills.github.com/,pendiente
+6,fundamentos,0,GitHub Student Developer Pack (herramientas gratis por ser estudiante),GitHub Education,inglés,gratis,no aplica,https://education.github.com/pack,pendiente
+7,ml,1,Kaggle Learn: Python / Pandas / Intro to Machine Learning,Kaggle,inglés,gratis,gratis,https://www.kaggle.com/learn,pendiente
+8,ml,1,Machine Learning Crash Course,Google,inglés,gratis,no,https://developers.google.com/machine-learning/crash-course,pendiente
+9,ml,1,Machine Learning Specialization (Andrew Ng),Coursera / DeepLearning.AI,inglés,gratis con ayuda económica,gratis con ayuda económica,https://www.coursera.org/specializations/machine-learning-introduction,pendiente
+10,ml,2,Mathematics for Machine Learning (Imperial College),Coursera,inglés,gratis con ayuda económica,gratis con ayuda económica,https://www.coursera.org/specializations/mathematics-machine-learning,pendiente
+11,ml,2,Deep Learning Specialization,Coursera / DeepLearning.AI,inglés,gratis con ayuda económica,gratis con ayuda económica,https://www.coursera.org/specializations/deep-learning,pendiente
+12,ml,2,Practical Deep Learning for Coders,fast.ai,inglés,gratis,no,https://course.fast.ai/,pendiente
+13,ml,3,Machine Learning in Production (MLOps),Coursera / DeepLearning.AI,inglés,gratis con ayuda económica,gratis con ayuda económica,https://www.coursera.org/learn/introduction-to-machine-learning-in-production,pendiente
+14,ml,4,AWS Certified Machine Learning Engineer - Associate (examen),AWS,inglés,DE PAGO (examen) - cuando tengas ingresos,de pago,https://aws.amazon.com/certification/,futuro
+15,ia,1,Elements of AI,Universidad de Helsinki,español disponible,gratis,gratis,https://www.elementsofai.com/,pendiente
+16,ia,2,Hugging Face LLM Course y Agents Course,Hugging Face,inglés,gratis,gratis,https://huggingface.co/learn,pendiente
+17,ia,2,Short courses de IA generativa,DeepLearning.AI,inglés,gratis,no,https://www.deeplearning.ai/short-courses/,pendiente
+18,ia,3,Generative AI with Large Language Models,Coursera / DeepLearning.AI + AWS,inglés,gratis con ayuda económica,gratis con ayuda económica,https://www.coursera.org/learn/generative-ai-with-llms,pendiente
+19,ia,3,Stanford CS224N (NLP con Deep Learning),Stanford (videos en YouTube),inglés,gratis,no,https://web.stanford.edu/class/cs224n/,pendiente
+20,ia,3,Stanford CS231n (Visión por computadora),Stanford (materiales libres),inglés,gratis,no,https://cs231n.stanford.edu/,pendiente
+21,ia,3,Rutas de IA en Microsoft Learn (preparación AI-102),Microsoft Learn,inglés/español,gratis (el examen es de pago),no (insignias gratis),https://learn.microsoft.com/training/,pendiente
+22,telecom,1,Networking Basics / Python Essentials,Cisco Networking Academy,inglés/español,gratis,insignia gratis,https://www.netacad.com/,pendiente
+23,telecom,1,MATLAB Onramp y Signal Processing Onramp,MathWorks,inglés,gratis,gratis,https://matlabacademy.mathworks.com/,pendiente
+24,telecom,2,Wireless Communications for Everybody,Coursera (Yonsei),inglés,gratis con ayuda económica,gratis con ayuda económica,https://www.coursera.org/learn/wireless-communications,pendiente
+25,telecom,2,Cursos de 5G / IA para telecom,ITU Academy,inglés,muchos gratis,varios gratis,https://academy.itu.int/,pendiente
+26,telecom,2,HCIA (5G / Datacom / IA) - Huawei ICT Academy,Huawei Talent,inglés/español,cursos gratis,examen a veces con voucher,https://e.huawei.com/en/talent/,pendiente
+27,telecom,3,IA para redes inalámbricas (Sionna) y otros cursos,NVIDIA Deep Learning Institute,inglés,algunos gratis,algunos gratis,https://www.nvidia.com/en-us/training/,pendiente
+28,telecom,4,CCNA (examen),Cisco,inglés,DE PAGO (examen) - cuando tengas ingresos,de pago,https://www.netacad.com/,futuro
+29,comunicacion,0,Inglés diario (listening y vocabulario),BBC Learning English,inglés,gratis,no,https://www.bbc.co.uk/learningenglish,pendiente
+30,comunicacion,0,Conversación con nativos (intercambio de idiomas),Apps Tandem / HelloTalk,inglés,gratis,no,https://www.tandem.net/,pendiente
+31,comunicacion,1,Introduction to Public Speaking,Coursera (University of Washington),inglés,gratis con ayuda económica,gratis con ayuda económica,https://www.coursera.org/learn/public-speaking,pendiente
+32,comunicacion,3,Writing in the Sciences,Coursera (Stanford),inglés,gratis con ayuda económica,gratis con ayuda económica,https://www.coursera.org/learn/sciwrite,pendiente
