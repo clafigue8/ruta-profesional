@@ -15,10 +15,15 @@ Ruta de Google Cloud con **5 actividades** (cursos). Prepara para la certificaci
 | Certificado | Se desbloquea en "Completion" al terminar el curso |
 
 ## Actividades de la ruta
-- [ ] Actividad en curso: Gen AI: Unlock Foundational Concepts (nombre por confirmar), temario abajo
-- [ ] Las otras 4 actividades: por registrar
+| # | Curso | Estado |
+|---|---|---|
+| 1 | Gen AI: Beyond the Chatbot | ✅ terminado |
+| 2 | Gen AI: Unlock Foundational Concepts | 🔄 en curso (temario abajo) |
+| 3 | Gen AI: Navigate the Landscape | pendiente |
+| 4 | Gen AI Apps: Transform Your Work | pendiente |
+| 5 | Gen AI Agents: Transform Your Organization | pendiente |
 
-## Temario de la actividad en curso
+## Temario del curso 2: Gen AI: Unlock Foundational Concepts
 
 ### 1. Core gen AI concepts
 - [x] Introduction to gen AI foundational concepts

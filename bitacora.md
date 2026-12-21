@@ -17,4 +17,4 @@ Aquí se anota qué se hizo en cada sesión, para no perder el hilo.
 - Se revisó el documento de su investigación sobre ML en el simulador fotovoltaico.
 - Se registró la Escuela de ML del ICTP (UNAH) como curso terminado en `cursos.csv`.
 - Se creó `07-investigacion/` con el plan para implementar cada función en Python.
-- Se registró la ruta **Generative AI Leader Certification** de Google Skills (programa Talent Up) en `cursos.csv` como **en curso**, con su temario y avance en `mis-cursos/google-generative-ai-leader.md`. Módulo 1 casi listo (falta el Quiz 1).
+- Se registró la ruta **Generative AI Leader Certification** de Google Skills (programa Talent Up) en `cursos.csv` como **en curso**, con su temario y avance en `mis-cursos/google-generative-ai-leader.md`. Curso 1 de 5 (*Gen AI: Beyond the Chatbot*) terminado; curso 2 (*Gen AI: Unlock Foundational Concepts*) en curso, con el módulo 1 casi listo (falta el Quiz 1).
