@@ -12,3 +12,8 @@ Aquí se anota qué se hizo en cada sesión, para no perder el hilo.
 - Se creó el horario semanal de la Fase 0: `00-fundamentos/horario-fase0.md` (12 semanas, ~10 h/semana).
 - **Siguiente paso:** Semana 1 → clase 0 de CS50P + 3Blue1Brown cap. 1-2 + pedir el GitHub Student Pack.
 - Se agregó `biblioteca.md` (libros gratuitos por rama y nivel) y la rama **fotovoltaica** (`06-fotovoltaica/` + 4 cursos en `cursos.csv`).
+
+## 2026-12-21 — Sesión 1 (investigación)
+- Se revisó el documento de su investigación sobre ML en el simulador fotovoltaico.
+- Se registró la Escuela de ML del ICTP (UNAH) como curso terminado en `cursos.csv`.
+- Se creó `07-investigacion/` con el plan para implementar cada función en Python.

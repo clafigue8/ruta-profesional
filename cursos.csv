@@ -35,3 +35,4 @@ id,rama,fase,nombre,plataforma,idioma,costo,certificado,url,estado
 34,fotovoltaica,1,Solar Energy Basics,Coursera (SUNY),inglés,gratis con ayuda económica,gratis con ayuda económica,https://www.coursera.org/learn/solar-energy-basics,pendiente
 35,fotovoltaica,2,Cursos de Solar Energy de DelftX (modo audit),edX (TU Delft),inglés,gratis (audit),de pago,https://www.edx.org/school/delftx,pendiente
 36,fotovoltaica,2,pvlib-python: simulación de sistemas fotovoltaicos,pvlib (documentación y tutoriales),inglés,gratis,no,https://pvlib-python.readthedocs.io/,pendiente
+37,ml,0,Escuela de Teoría y Aplicaciones de Machine Learning (ICTP - Física sin Fronteras: Honduras),UNAH / ICTP (presencial; 23 nov - 4 dic 2026),español/inglés,gratis,certificado de participación,https://machine-learning-honduras.org,terminado

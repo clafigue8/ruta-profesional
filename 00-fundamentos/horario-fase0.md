@@ -44,8 +44,10 @@
 | 11 | Proyecto final: diseño y código | Repaso de derivadas parciales (ya las viste en la carrera) | Escribir en inglés la descripción del proyecto |
 | 12 | Proyecto final: entrega 🎓 | — | Descargar el certificado de CS50P y subirlo a LinkedIn |
 
-### 💡 Idea de proyecto final (aprovecha tu carrera)
-Una **calculadora de circuitos eléctricos** (ley de Ohm, resistencias en serie y paralelo, potencia) o un programa que **analice datos de consumo eléctrico** desde un archivo CSV. Así tu primer proyecto ya conecta Python con Ingeniería Eléctrica, y lo puedes mostrar en tu portafolio.
+### 💡 Proyecto final: tu mini-simulador fotovoltaico
+Un **simulador horario sencillo de un sistema FV aislado** en Python: lee un CSV de irradiación, calcula la generación, resta la demanda, actualiza el estado de la batería y cuenta las horas sin servicio. Es la base de tu investigación, escrita por ti. Ver [`07-investigacion/`](../07-investigacion/).
+
+Además, en las semanas 4, 7 y 9 hay mini-ejercicios con tu propio tema (ver la Etapa 1 en `07-investigacion/`).
 
 ---
 
