@@ -18,3 +18,4 @@ Aquí se anota qué se hizo en cada sesión, para no perder el hilo.
 - Se registró la Escuela de ML del ICTP (UNAH) como curso terminado en `cursos.csv`.
 - Se creó `07-investigacion/` con el plan para implementar cada función en Python.
 - Se registró la ruta **Generative AI Leader Certification** de Google Skills (programa Talent Up) en `cursos.csv` como **en curso**, con su temario y avance en `mis-cursos/google-generative-ai-leader.md`. Curso 1 de 5 (*Gen AI: Beyond the Chatbot*) terminado; curso 2 (*Gen AI: Unlock Foundational Concepts*) en curso, con el módulo 1 casi listo (falta el Quiz 1).
+- **Fecha límite de la ruta Generative AI Leader: 27 de diciembre de 2026** (90 días desde la activación de la beca, el 28 de septiembre). Falta: terminar el curso 2 y hacer los cursos 3, 4 y 5. Se preguntó a soporte de Talent Up la fecha exacta y si la beca cubre el examen.

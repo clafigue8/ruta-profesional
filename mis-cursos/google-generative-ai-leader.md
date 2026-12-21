@@ -2,7 +2,7 @@
 
 Ruta de Google Cloud con **5 actividades** (cursos). Prepara para la certificación *Generative AI Leader*: entender qué puede hacer la IA generativa y cómo aprovecharla en una organización.
 
-> **Ojo:** los cursos de la ruta son gratis, pero el **examen oficial de certificación es de pago**. La insignia de cada curso sí es gratis.
+> **Ojo:** fuera de una beca, el **examen oficial de certificación es de pago**. La beca Talent Up dice "completar su ruta y certificarse", así que podría cubrirlo: está por confirmar con soporte.
 
 | Campo | Dato |
 |---|---|
@@ -10,7 +10,8 @@ Ruta de Google Cloud con **5 actividades** (cursos). Prepara para la certificaci
 | Administrada por | Google Cloud |
 | Rama | IA |
 | Estado | en curso |
-| Inicio | 2026-12 |
+| Inicio | 2026-09-11 (beca Talent Up activada el 2026-09-28) |
+| **Fecha límite** | **2026-12-27** (90 días desde la activación; por confirmar con soporte de Talent Up) |
 | Fin | — |
 | Certificado | Se desbloquea en "Completion" al terminar el curso |
 
