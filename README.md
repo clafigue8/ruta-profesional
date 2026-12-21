@@ -6,7 +6,7 @@ Todo lo de aquí es gratis o se puede obtener gratis con ayuda económica.
 ## 📂 Estructura
 | Carpeta | Contenido |
 |---|---|
-| [`00-fundamentos/`](00-fundamentos/) | Python, matemáticas, Git: la base de todo |
+| [`00-fundamentos/`](00-fundamentos/) | Python, matemáticas, Git: la base de todo · [**horario de la Fase 0**](00-fundamentos/horario-fase0.md) |
 | [`01-ml/`](01-ml/) | Machine Learning |
 | [`02-ia/`](02-ia/) | Inteligencia Artificial y LLMs |
 | [`03-telecom/`](03-telecom/) | Telecomunicaciones y su cruce con IA |
